@@ -1,4 +1,3 @@
-## `cursor`
 Cursor object.
 
 ###### syntax
